@@ -8,4 +8,3 @@ Documentation needed:
 1)  Can you detail the process of how your code works?
 
 - Chris
-ccdpowell@gmail.com
